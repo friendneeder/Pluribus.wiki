@@ -1,4 +1,4 @@
-Game Theory in Action: Pluribus and CFR in Texas Hold'em (1) - Understanding Nash Equilibrium
+[Game Theory in Action: Pluribus and CFR in Texas Hold'em (1) - Understanding Nash Equilibrium](https://github.com/friendneeder/Pluribus/wiki/Game-Theory-in-Action:-Pluribus-and-CFR-in-Texas-Hold'em-(1)-%E2%80%90-Understanding-Nash-Equilibrium)
 
 Game Theory in Action: Pluribus and CFR in Texas Hold'em (2) CFR Counterfactual Regret Minimization Algorithm
 
